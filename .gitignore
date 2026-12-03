@@ -1,0 +1,19 @@
+﻿# Node / Next.js
+node_modules/
+.next/
+out/
+.env
+.env.local
+
+# Python / FastAPI
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# Local SQLite database & OS files
+*.db
+*.sqlite3
+.DS_Store
+Thumbs.db
